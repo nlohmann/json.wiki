@@ -1,5 +1,3 @@
-# nlohmann::basicjson::empty
-
 ```cpp
 bool empty() const;
 ```
