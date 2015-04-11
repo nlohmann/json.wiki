@@ -73,6 +73,9 @@ Note the type `json` is a typedef for the class `basic_json` with its default ty
 
 ### Type support
 
+- (implicit value conversion)
+- [**get**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::get)<br>
+  explicit value conversion
 - `type`
 - [**is_null**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_null)<br>
   whether value is null
@@ -86,9 +89,6 @@ Note the type `json` is a typedef for the class `basic_json` with its default ty
   whether value is array
 - [**is_string**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_string)<br>
   whether value is string
-- [**get**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::get)<br>
-  explicit value conversion
-- (implicit value conversion)
 
 ### Element access
 
