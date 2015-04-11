@@ -6,6 +6,10 @@ bool empty() const;
 
 Checks if a JSON value has no elements, i.e. whether `begin() == end()`.
 
+## Parameters
+
+None.
+
 ## Return value
 
 The return value depends on the different value types and is defined as follows:
@@ -18,10 +22,6 @@ The return value depends on the different value types and is defined as follows:
 | number     | `false`               |
 | object     | `ObjectType::empty()` |
 | array      | `ArrayType::empty()`  |
-
-## Parameter
-
-None.
 
 ## Complexity
 
