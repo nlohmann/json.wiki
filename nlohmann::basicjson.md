@@ -89,8 +89,10 @@ Note the type `json` is a typedef for the class `basic_json` with its default ty
   returns an iterator to the beginning
 - [**end**, **cend**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::end)<br>
   returns an iterator to the end
-- `rbegin`, `crbegin`
-- `rend`, `crend`
+- [**rbegin**, **crbegin**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::rbegin)<br>
+  returns a reverse iterator to the beginning
+- [**rend**, **crend**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::rend)<br>
+  returns a reverse iterator to the end
 
 ### Capacity
 
