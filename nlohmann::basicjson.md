@@ -1,4 +1,4 @@
-Defined in header `json.hpp`
+Defined in header [`json.hpp`](https://github.com/nlohmann/json/blob/master/src/json.hpp)
 
 ```cpp
 template <
