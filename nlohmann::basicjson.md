@@ -73,7 +73,7 @@ Note the type `json` is a typedef for the class `basic_json` with its default ty
 
 ### Type support
 
-- [**(implicit value conversion)**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::operator-T)
+- [**(implicit value conversion)**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::operator-T())
 - [**get**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::get)<br>
   explicit value conversion
 - `type`
