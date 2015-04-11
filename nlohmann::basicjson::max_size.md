@@ -58,5 +58,4 @@ Maximum size of a JSON array is 1152921504606846975
 ## See also
 
 - [**size**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::size)<br>
-returns the number of elements<br>
-_public member function_
+returns the number of elements
