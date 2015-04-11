@@ -8,11 +8,19 @@ template <
     class BooleanType = bool,
     class NumberIntegerType = int64_t,
     class NumberFloatType = double,
-    class Allocator = std::allocator
+    class AllocatorType = std::allocator
 > class basic_json;
 ```
 
 ## Template parameters
+
+- `ObjectType`
+- `ArrayType`
+- `StringType`
+- `BooleanType`
+- `NumberIntegerType`
+- `NumberFloatType`
+- `AllocatorType`
 
 ## Iterator invalidation
 
@@ -25,7 +33,7 @@ template <
 | `const_reference` | `const value_type&` |
 | `difference_type` | `std::ptrdiff_t` |
 | `size_type` | `std::size_t` |
-| `allocator_type` | `Allocator<basic_json>` |
+| `allocator_type` | `AllocatorType<basic_json>` |
 | `pointer` | `std::allocator_traits<allocator_type>::pointer` |
 | `const_pointer` | `std::allocator_traits<allocator_type>::const_pointer` |
 | `iterator` | random access iterator |
