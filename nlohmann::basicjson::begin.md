@@ -8,6 +8,8 @@ const_iterator cbegin() const;
 
 Returns an iterator to the first value in the JSON container. If the JSON container is empty, the returned iterator will be equal to `end()`.
 
+![illustration of iterators](http://upload.cppreference.com/mwiki/images/1/1b/range-begin-end.svg)
+
 ## Parameters
 
 None.
