@@ -55,6 +55,9 @@ values contains 4 elements.
 
 ## See also
 
-- [empty](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::empty)<br>
+- [**empty**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::empty)<br>
 checks whether the container is empty<br>
-public member function
+_public member function_
+- [**max_size**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::max_size)<br>
+returns the maximum possible number of elements<br>
+_public member function_
