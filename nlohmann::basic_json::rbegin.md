@@ -28,5 +28,5 @@ None. The function's noexcept-specification is `noexcept`.
 
 ## See also
 
-- [**rend**, **crend**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::rend)<br>
+- [**rend**, **crend**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::rend)<br>
   returns a reverse iterator to the end
