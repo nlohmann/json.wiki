@@ -30,3 +30,8 @@ Linear in the size of the container.
 ## Exceptions
 
 None. The function's noexcept-specification is `noexcept`.
+
+## See also
+
+- [**erase**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::erase)<br>
+erases elements
