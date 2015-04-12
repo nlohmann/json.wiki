@@ -28,5 +28,5 @@ None. The function's noexcept-specification is `noexcept`.
 
 ## See also
 
-- [**begin**, **cbegin**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::begin)<br>
+- [**begin**, **cbegin**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::begin)<br>
   returns an iterator to the beginning
