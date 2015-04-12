@@ -27,5 +27,5 @@ Constant.
 
 ## See also
 
-- [**front**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::front)<br>
+- [**front**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::front)<br>
   access the first element
