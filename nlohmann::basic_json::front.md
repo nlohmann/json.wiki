@@ -27,5 +27,5 @@ Constant.
 
 ## See also
 
-- [**back**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::back)<br>
+- [**back**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::back)<br>
   access the last element
