@@ -92,7 +92,8 @@ Note the type `json` is a typedef for the class `basic_json` with its default ty
 
 ### Element access
 
-- `at`
+- [**at**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::at)<br>
+  access specific elements with bound checking
 - `operator[]`
 - [**front**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::front)<br>
   access the first element
