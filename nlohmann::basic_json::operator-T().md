@@ -13,7 +13,7 @@ None.
 
 ## Return value
 
-The return value is [`get<T>()`](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::get).
+The return value is [`get<T>()`](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::get).
 
 ## Complexity
 
@@ -51,5 +51,5 @@ int main()
 
 ## See also
 
-- [**get**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::get)<br>
+- [**get**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::get)<br>
   explicit value conversion
