@@ -73,56 +73,56 @@ Note the type `json` is a typedef for the class `basic_json` with its default ty
 
 ### Type support
 
-- [**(implicit value conversion)**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::operator-T())
-- [**get**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::get)<br>
+- [**(implicit value conversion)**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::operator-T())
+- [**get**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::get)<br>
   explicit value conversion
 - `type`
-- [**is_null**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_null)<br>
+- [**is_null**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_null)<br>
   whether value is null
-- [**is_boolean**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_boolean)<br>
+- [**is_boolean**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_boolean)<br>
   whether value is boolean
-- [**is_number**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_number)<br>
+- [**is_number**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_number)<br>
   whether value is number
-- [**is_object**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_object)<br>
+- [**is_object**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_object)<br>
   whether value is object
-- [**is_array**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_array)<br>
+- [**is_array**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_array)<br>
   whether value is array
-- [**is_string**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_string)<br>
+- [**is_string**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_string)<br>
   whether value is string
 
 ### Element access
 
-- [**at**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::at)<br>
+- [**at**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::at)<br>
   access specific elements with bound checking
 - `operator[]`
-- [**front**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::front)<br>
+- [**front**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::front)<br>
   access the first element
-- [**back**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::back)<br>
+- [**back**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::back)<br>
   access the last element
 
 ### Iterators
 
-- [**begin**, **cbegin**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::begin)<br>
+- [**begin**, **cbegin**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::begin)<br>
   returns an iterator to the beginning
-- [**end**, **cend**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::end)<br>
+- [**end**, **cend**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::end)<br>
   returns an iterator to the end
-- [**rbegin**, **crbegin**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::rbegin)<br>
+- [**rbegin**, **crbegin**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::rbegin)<br>
   returns a reverse iterator to the beginning
-- [**rend**, **crend**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::rend)<br>
+- [**rend**, **crend**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::rend)<br>
   returns a reverse iterator to the end
 
 ### Capacity
 
-- [**empty**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::empty)<br>
+- [**empty**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::empty)<br>
 checks whether the container is empty
-- [**size**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::size)<br>
+- [**size**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::size)<br>
 returns the number of elements
-- [**max_size**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::max_size)<br>
+- [**max_size**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::max_size)<br>
 returns the maximum possible number of elements
 
 ### Modifiers
 
-- [**erase**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::erase)<br>
+- [**erase**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::erase)<br>
 erases elements
 - `clear`
 - `push_back`
