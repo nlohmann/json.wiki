@@ -59,13 +59,13 @@ true
 
 ## See also
 
-- [**is_null**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_null)<br>
+- [**is_null**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_null)<br>
   whether value is null
-- [**is_boolean**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_boolean)<br>
+- [**is_boolean**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_boolean)<br>
   whether value is boolean
-- [**is_object**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_object)<br>
+- [**is_object**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_object)<br>
   whether value is object
-- [**is_array**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_array)<br>
+- [**is_array**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_array)<br>
   whether value is array
-- [**is_string**](https://github.com/nlohmann/json/wiki/nlohmann::basicjson::is_string)<br>
+- [**is_string**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::is_string)<br>
   whether value is string
