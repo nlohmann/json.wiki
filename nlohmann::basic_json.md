@@ -66,12 +66,14 @@ Note the type `json` is a typedef for the class `basic_json` with its default ty
 
 ## Member functions
 
-- (constructor)
-- (destructor)
+- [**(constructor)**]((https://github.com/nlohmann/json/wiki/nlohmann::basic_json::basic_json)<br>
+  constructs the container
+- [**(destructor)**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::~basic_json)<br>
+  destructs the container
 - [**operator=**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::operator=)<br>
-assigns values to the container
+  assigns values to the container
 - [**get_allocator**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::get_allocator)<br>
-returns the associated allocator 
+  returns the associated allocator 
 
 ### Type support
 
