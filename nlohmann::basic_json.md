@@ -66,7 +66,7 @@ Note the type `json` is a typedef for the class `basic_json` with its default ty
 
 ## Member functions
 
-- [**(constructor)**]((https://github.com/nlohmann/json/wiki/nlohmann::basic_json::basic_json)<br>
+- [**(constructor)**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::basic_json)<br>
   constructs the container
 - [**(destructor)**](https://github.com/nlohmann/json/wiki/nlohmann::basic_json::~basic_json)<br>
   destructs the container
