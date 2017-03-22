@@ -9,7 +9,7 @@ In case of bugs, there may be another 2.x.x release. However, pushing forward ve
 - The [`master`](https://github.com/nlohmann/json/tree/master) branch contains the code of version 2.1.1. This branch should be seen as **stable** in the sense that it not will not be touched until the next release.
 - The [`develop`](https://github.com/nlohmann/json/tree/develop) branch will be the place where the transition toward version 3.0.0 will happen. This branch is **unstable**. This branch will soon contain code that is incompatible to the 2.x.x version. That is, existing code may not compile with this library version.
 
-:warning: Please **do not** use the `develop` branch for productive use.
+:warning: Please **do not** use the `develop` branch for production use.
 
 # Changes
 
