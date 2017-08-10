@@ -57,6 +57,7 @@ ss >> j;
 
 ## User-defined exceptions
 
+```
 (stub)
 
 invalid_iterator.201 | domain_error
@@ -110,3 +111,4 @@ parse_error.109 | invalid_argument
 parse_error.110 | out_of_range
 parse_error.111 | invalid_argument
 parse_error.112 | invalid_argument
+```
