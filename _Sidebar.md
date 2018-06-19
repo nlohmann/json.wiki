@@ -1,1 +1,4 @@
 - [About](About)
+- [Downloads](Downloads)
+- [Documentation](Documentation)
+- [Community](Community)
