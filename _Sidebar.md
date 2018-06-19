@@ -1,4 +1,8 @@
 - [About](About)
+  - [Design Goals](Design-Goals)
+  - [Quick Start](Quick-Start)
+  - [Examples](Examples)
+  - [Notes](Notes)
 - [Downloads](Downloads)
 - [Documentation](Documentation)
 - [Community](Community)
