@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/nlohmann/json/master/doc/json.gif)
