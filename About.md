@@ -1,1 +1,1 @@
-- [Design Goals](Design Goals)
+- [Design Goals](Design-Goals)
