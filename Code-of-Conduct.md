@@ -1,1 +1,1 @@
-[full text of the code of conduct](https://github.com/nlohmann/json/blob/develop/CODE_OF_CONDUCT.md)
+Read the [full text of the Code of Conduct](https://github.com/nlohmann/json/blob/develop/CODE_OF_CONDUCT.md).
